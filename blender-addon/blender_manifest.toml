@@ -1,0 +1,22 @@
+schema_version = "1.0.0"
+
+id = "hairdeck_hair_cards"
+version = "1.0.0"
+name = "HairDeck Hair Cards"
+tagline = "Generate stylized hair-card 3D models in Blender"
+maintainer = "HairDeck Integrations"
+type = "add-on"
+
+site_url = "https://github.com/ozcoco/HairDeck-Integrations"
+tags = ["Mesh", "Import-Export", "Material"]
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:MIT"]
+copyright = ["2026 HairDeck Integrations"]
+
+[permissions]
+files = "Run HairDeck CLI and read or write local job data and GLB files"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc", ".vscode/", ".venv/", "tests/"]

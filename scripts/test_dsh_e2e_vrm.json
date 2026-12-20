@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "timedOut": false,
+  "job": {
+    "jobId": "hd-20261221-000042-36c6",
+    "type": "vrm",
+    "state": "succeeded",
+    "createdAt": 1797782442849,
+    "updatedAt": 1797782460868,
+    "finishedAt": 1797782460866,
+    "elapsedSeconds": 18,
+    "params": {
+      "jobId": "hd-20261220-235953-aaf2",
+      "seed": 12345,
+      "render": false
+    },
+    "resultDir": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261220-235953-aaf2\\ex01",
+    "logPath": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261221-000042-36c6\\hairdeck.log",
+    "exitCode": 0,
+    "error": null,
+    "outputs": [
+      {
+        "seed": 12345,
+        "vrm": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261220-235953-aaf2\\ex01\\avatar_seed12345.vrm",
+        "infoJson": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261220-235953-aaf2\\ex01\\vrm_seed12345\\vrm_info.json",
+        "checkJson": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261220-235953-aaf2\\ex01\\vrm_seed12345\\check.json",
+        "otherVrmFiles": [
+          "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261220-235953-aaf2\\ex01\\vrm_seed12345\\avatar_gen.vrm"
+        ]
+      }
+    ],
+    "seeds": [
+      12345
+    ],
+    "parentJobId": "hd-20261220-235953-aaf2"
+  }
+}

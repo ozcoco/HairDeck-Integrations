@@ -1,0 +1,77 @@
+DSH Blender Bridge addon registered
+== HairDeck Blender extension e2e ==
+addon_enable: {'FINISHED'}
+addon_utils.check: (True, True)
+in prefs: True
+loaded module: %APPDATA%\Blender Foundation\Blender\5.3\extensions\user_default\hairdeck_hair_cards\__init__.py
+operator names: ['cancel', 'check', 'generate', 'import_last', 'use_active_image']
+image: D:\AI\HairDeck\workspace\data\demo_examples\ex01.png True
+
+HairDeck Blender extension - environment check
+==============================================
+repoRoot:    D:\AI\HairDeck
+pythonExe:   D:\AI\HairDeck\.venv\Scripts\python.exe
+outputRoot:  D:\AI\HairDeck\plugin_data\blender_jobs
+
+[PASS] HairDeck repository            D:\AI\HairDeck\scripts\image_to_hair.py
+[PASS] HairDeck CLI                   D:\AI\HairDeck\scripts\image_to_hair.py
+[PASS] HairDeck Python                D:\AI\HairDeck\.venv\Scripts\python.exe
+[PASS] image_model                    D:\AI\HairDeck\workspace\ckpt\image_model\model.safetensors
+[PASS] color_model                    D:\AI\HairDeck\workspace\ckpt\color_model\model.safetensors
+[PASS] chain_model                    D:\AI\HairDeck\workspace\ckpt\chain_model\model.safetensors
+[PASS] card_vae                       D:\AI\HairDeck\workspace\ckpt\card_vae\model.safetensors
+[PASS] BiRefNet matting               D:\AI\HairDeck\workspace\third_party\weights\birefnet_matting\model.safetensors
+[PASS] SAM 3                          D:\AI\HairDeck\workspace\third_party\weights\sam3\sam3.pt
+[PASS] DINOv3                         D:\AI\HairDeck\workspace\third_party\weights\dinov3\model.safetensors
+[PASS] Managed Blender (VRM only)     D:\AI\HairDeck\workspace\third_party\blender\blender-4.2.23-windows-x64\blender.exe
+
+Python: Python 3.12.10
+RESULT: READY - generation dependencies present
+Note: the managed Blender/VRM add-on is optional here; this extension only generates and imports GLB.
+
+Info: 环境就绪：Python、权重文件齐全（GPU 需生成时才会加载模型）。
+check result: {'FINISHED'}
+HairDeck Blender extension - environment check
+==============================================
+repoRoot:    D:\AI\HairDeck
+pythonExe:   D:\AI\HairDeck\.venv\Scripts\python.exe
+outputRoot:  D:\AI\HairDeck\plugin_data\blender_jobs
+
+[PASS] HairDeck repository            D:\AI\HairDeck\scripts\image_to_hair.py
+[PASS] HairDeck CLI                   D:\AI\HairDeck\scripts\image_to_hair.py
+[PASS] HairDeck Python                D:\AI\HairDeck\.venv\Scripts\python.exe
+[PASS] image_model                    D:\AI\HairDeck\workspace\ckpt\image_model\model.safetensors
+[PASS] color_model                    D:\AI\HairDeck\workspace\ckpt\color_model\model.safetensors
+[PASS] chain_model                    D:\AI\HairDeck\workspace\ckpt\chain_model\model.safetensors
+[PASS] card_vae                       D:\AI\HairDeck\workspace\ckpt\card_vae\model.safetensors
+[PASS] BiRefNet matting               D:\AI\HairDeck\workspace\third_party\weights\birefnet_matting\model.safetensors
+[PASS] SAM 3                          D:\AI\HairDeck\workspace\third_party\weights\sam3\sam3.pt
+[PASS] DINOv3                         D:\AI\HairDeck\workspace\third_party\weights\dinov3\model.safetensors
+[PASS] Managed Blender (VRM only)     D:\AI\HairDeck\workspace\third_party\blender\blender-4.2.23-windows-x64\blender.exe
+
+Python: Python 3.12.10
+RESULT: READY - generation dependencies present
+Note: the managed Blender/VRM add-on is optional here; this extension only generates and imports GLB.
+Info: HairDeck 任务已启动：hd-b-20261221-000353-b4552c
+generate result: {'FINISHED'} state: RUNNING job: hd-b-20261221-000353-b4552c
+state: RUNNING | 生成中…
+00:04:37 | INFO: Data are loaded, start creating Blender stuff
+00:04:37 | INFO: Blender create Mesh node hair_cards
+00:04:37 | INFO: Blender create Mesh node spring_chains
+00:04:37 | INFO: glTF import finished in 0.04s
+state: SUCCEEDED | 完成：已导入 2 个对象、2 个新材质到 1 个集合（HairDeck_seed12345）。
+final scene state: SUCCEEDED
+final message: 完成：已导入 2 个对象、2 个新材质到 1 个集合（HairDeck_seed12345）。
+job snapshot: {"jobId": "hd-b-20261221-000353-b4552c", "state": "succeeded", "exitCode": 0, "message": "生成完成（管线 10.7 秒）。", "resultDir": "D:\\AI\\HairDeck\\plugin_data\\blender_jobs\\jobs\\hd-b-20261221-000353-b4552c\\ex01", "logPath": "D:\\AI\\HairDeck\\plugin_data\\blender_jobs\\jobs\\hd-b-20261221-000353-b4552c\\hairdeck.log", "timings": {"prep": 6.246, "dino+dit+decode": 1.74, "colors": 1.168, "chains": 1.11, "glb": 0.267, "total": 10.716}}
+outputs: [{"seed": 12345, "nCards": 114, "nChains": 23, "glb": "D:\\AI\\HairDeck\\plugin_data\\blender_jobs\\jobs\\hd-b-20261221-000353-b4552c\\ex01\\hair_seed12345.glb", "noheadGlb": "D:\\AI\\HairDeck\\plugin_data\\blender_jobs\\jobs\\hd-b-20261221-000353-b4552c\\ex01\\hair_seed12345_nohead.glb", "chainsGlb": "D:\\AI\\HairDeck\\plugin_data\\blender_jobs\\jobs\\hd-b-20261221-000353-b4552c\\ex01\\hair_seed12345_chains.glb", "noheadChainsGlb": "D:\\AI\\HairDeck\\plugin_data\\blender_jobs\\jobs\\hd-b-20261221-000353-b4552c\\ex01\\hair_seed12345_nohead_chains.glb", "cardsJson": "D:\\AI\\HairDeck\\plugin_data\\blender_jobs\\jobs\\hd-b-20261221-000353-b4552c\\ex01\\cards_seed12345.json", "chainsJson": "D:\\AI\\HairDeck\\plugin_data\\blender_jobs\\jobs\\hd-b-20261221-000353-b4552c\\ex01\\chains_seed12345.json", "prepPng": "D:\\AI\\HairDeck\\plugin_data\\blender_jobs\\jobs\\hd-b-20261221-000353-b4552c\\ex01\\prep.png"}]
+collection objects: 2 ['hair_cards:MESH', 'spring_chains:MESH']
+materials: ['hair', 'spring_chains']
+mesh stats: vertices=21122 faces=48520 bbox=[0.009, 0.04, 0.32] size=[0.452, 0.217, 0.396]
+result files:
+D:\AI\HairDeck\plugin_data\blender_jobs\jobs\hd-b-20261221-000353-b4552c\ex01\hair_seed12345_nohead_chains.glb
+Info: Saved as "hairdeck_blender_e2e.blend"
+BLENDER_E2E_OK
+DSH Blender Bridge addon unregistered
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

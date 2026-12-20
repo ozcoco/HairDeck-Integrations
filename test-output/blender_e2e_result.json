@@ -1,0 +1,56 @@
+{
+  "ok": true,
+  "blender": "5.3.0",
+  "extensionModule": "bl_ext.user_default.hairdeck_hair_cards",
+  "moduleFile": "%APPDATA%\\Blender Foundation\\Blender\\5.3\\extensions\\user_default\\hairdeck_hair_cards\\__init__.py",
+  "jobId": "hd-b-20261221-000353-b4552c",
+  "sceneState": "SUCCEEDED",
+  "message": "完成：已导入 2 个对象、2 个新材质到 1 个集合（HairDeck_seed12345）。",
+  "collection": "HairDeck_seed12345",
+  "objectCount": 2,
+  "objects": [
+    {
+      "name": "hair_cards",
+      "type": "MESH"
+    },
+    {
+      "name": "spring_chains",
+      "type": "MESH"
+    }
+  ],
+  "materials": [
+    "hair",
+    "spring_chains"
+  ],
+  "vertices": 21122,
+  "faces": 48520,
+  "bboxSize": [
+    0.452,
+    0.217,
+    0.396
+  ],
+  "timings": {
+    "prep": 6.246,
+    "dino+dit+decode": 1.74,
+    "colors": 1.168,
+    "chains": 1.11,
+    "glb": 0.267,
+    "total": 10.716
+  },
+  "outputs": [
+    {
+      "seed": 12345,
+      "nCards": 114,
+      "nChains": 23,
+      "glb": "D:\\AI\\HairDeck\\plugin_data\\blender_jobs\\jobs\\hd-b-20261221-000353-b4552c\\ex01\\hair_seed12345.glb",
+      "noheadGlb": "D:\\AI\\HairDeck\\plugin_data\\blender_jobs\\jobs\\hd-b-20261221-000353-b4552c\\ex01\\hair_seed12345_nohead.glb",
+      "chainsGlb": "D:\\AI\\HairDeck\\plugin_data\\blender_jobs\\jobs\\hd-b-20261221-000353-b4552c\\ex01\\hair_seed12345_chains.glb",
+      "noheadChainsGlb": "D:\\AI\\HairDeck\\plugin_data\\blender_jobs\\jobs\\hd-b-20261221-000353-b4552c\\ex01\\hair_seed12345_nohead_chains.glb",
+      "cardsJson": "D:\\AI\\HairDeck\\plugin_data\\blender_jobs\\jobs\\hd-b-20261221-000353-b4552c\\ex01\\cards_seed12345.json",
+      "chainsJson": "D:\\AI\\HairDeck\\plugin_data\\blender_jobs\\jobs\\hd-b-20261221-000353-b4552c\\ex01\\chains_seed12345.json",
+      "prepPng": "D:\\AI\\HairDeck\\plugin_data\\blender_jobs\\jobs\\hd-b-20261221-000353-b4552c\\ex01\\prep.png"
+    }
+  ],
+  "elapsedSeconds": 44.1,
+  "blend": "D:\\AI\\HairDeck-Integrations\\test-output\\hairdeck_blender_e2e.blend"
+}

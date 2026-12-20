@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "HairDeck 发丝建模",
+    "description": "通过本地 HairDeck 把人物图变成发丝卡片 3D 模型：状态检查、异步生成 GLB、任务查询/取消，以及从发束骨链导出 VRM 角色。"
+  }
+}

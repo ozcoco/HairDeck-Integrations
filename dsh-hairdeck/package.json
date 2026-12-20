@@ -1,0 +1,49 @@
+{
+  "name": "@local/dsh-hairdeck",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "HairDeck for DSH — generate stylized hair-card 3D models from a character image and export VRM through the locally deployed HairDeck pipeline",
+  "license": "MIT",
+  "author": "ozcoco",
+  "homepage": "https://github.com/ozcoco/HairDeck-Integrations/tree/main/dsh-hairdeck#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ozcoco/HairDeck-Integrations.git",
+    "directory": "dsh-hairdeck"
+  },
+  "bugs": {
+    "url": "https://github.com/ozcoco/HairDeck-Integrations/issues"
+  },
+  "keywords": [
+    "hairdeck",
+    "dsh-plugin",
+    "deepseek-harness",
+    "hair-cards",
+    "3d-modeling",
+    "vrm"
+  ],
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4",
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: hairdeck
+      name: '@local/dsh-hairdeck'

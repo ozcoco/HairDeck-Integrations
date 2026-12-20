@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "HairDeck Hair Modeling",
+    "description": "Generate stylized hair-card 3D models from a character image with local HairDeck: readiness checks, background GLB jobs, job inspection/cancel and VRM avatar export from hair chains."
+  }
+}

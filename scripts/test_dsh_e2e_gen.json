@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "timedOut": false,
+  "job": {
+    "jobId": "hd-20261220-235953-aaf2",
+    "type": "generate",
+    "state": "succeeded",
+    "createdAt": 1797782393610,
+    "updatedAt": 1797782442602,
+    "finishedAt": 1797782442599,
+    "elapsedSeconds": 49,
+    "params": {
+      "image": "D:\\AI\\HairDeck\\workspace\\data\\demo_examples\\ex01.png",
+      "seed": 12345,
+      "variations": 1,
+      "steps": 50,
+      "cfg": 2,
+      "chains": true,
+      "colors": true,
+      "fast": false
+    },
+    "resultDir": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261220-235953-aaf2\\ex01",
+    "logPath": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261220-235953-aaf2\\hairdeck.log",
+    "exitCode": 0,
+    "error": null,
+    "outputs": [
+      {
+        "seed": 12345,
+        "nCards": 114,
+        "nChains": 23,
+        "glb": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261220-235953-aaf2\\ex01\\hair_seed12345.glb",
+        "noheadGlb": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261220-235953-aaf2\\ex01\\hair_seed12345_nohead.glb",
+        "chainsGlb": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261220-235953-aaf2\\ex01\\hair_seed12345_chains.glb",
+        "noheadChainsGlb": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261220-235953-aaf2\\ex01\\hair_seed12345_nohead_chains.glb",
+        "cardsJson": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261220-235953-aaf2\\ex01\\cards_seed12345.json",
+        "chainsJson": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261220-235953-aaf2\\ex01\\chains_seed12345.json",
+        "prepPng": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261220-235953-aaf2\\ex01\\prep.png"
+      }
+    ],
+    "seeds": [
+      12345
+    ],
+    "timings": {
+      "prep": 8.122,
+      "dino+dit+decode": 1.705,
+      "colors": 1.23,
+      "chains": 1.173,
+      "glb": 0.31,
+      "total": 12.756
+    }
+  }
+}

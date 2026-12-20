@@ -1,0 +1,150 @@
+{
+  "generate": {
+    "jobId": "hd-20261221-000601-dfe8",
+    "type": "generate",
+    "state": "succeeded",
+    "createdAt": 1797782761283,
+    "updatedAt": 1797782800877,
+    "finishedAt": 1797782800863,
+    "elapsedSeconds": 39.6,
+    "params": {
+      "image": "D:\\AI\\HairDeck\\workspace\\data\\demo_examples\\ex01.png",
+      "seed": 12346,
+      "variations": 1,
+      "steps": 50,
+      "cfg": 2,
+      "chains": true,
+      "colors": true,
+      "fast": false
+    },
+    "resultDir": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261221-000601-dfe8\\ex01",
+    "logPath": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261221-000601-dfe8\\hairdeck.log",
+    "exitCode": 0,
+    "error": null,
+    "outputs": [
+      {
+        "seed": 12346,
+        "nCards": 105,
+        "nChains": 33,
+        "glb": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261221-000601-dfe8\\ex01\\hair_seed12346.glb",
+        "noheadGlb": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261221-000601-dfe8\\ex01\\hair_seed12346_nohead.glb",
+        "chainsGlb": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261221-000601-dfe8\\ex01\\hair_seed12346_chains.glb",
+        "noheadChainsGlb": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261221-000601-dfe8\\ex01\\hair_seed12346_nohead_chains.glb",
+        "cardsJson": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261221-000601-dfe8\\ex01\\cards_seed12346.json",
+        "chainsJson": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261221-000601-dfe8\\ex01\\chains_seed12346.json",
+        "prepPng": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261221-000601-dfe8\\ex01\\prep.png"
+      }
+    ],
+    "seeds": [
+      12346
+    ],
+    "timings": {
+      "prep": 6.267,
+      "dino+dit+decode": 1.681,
+      "colors": 1.11,
+      "chains": 1.096,
+      "glb": 0.253,
+      "total": 10.621
+    }
+  },
+  "vrm": {
+    "jobId": "hd-20261221-000643-8d25",
+    "type": "vrm",
+    "state": "succeeded",
+    "createdAt": 1797782803703,
+    "updatedAt": 1797782820918,
+    "finishedAt": 1797782820917,
+    "elapsedSeconds": 17.2,
+    "params": {
+      "jobId": "hd-20261221-000601-dfe8",
+      "seed": 12346,
+      "render": false
+    },
+    "resultDir": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261221-000601-dfe8\\ex01",
+    "logPath": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261221-000643-8d25\\hairdeck.log",
+    "exitCode": 0,
+    "error": null,
+    "outputs": [
+      {
+        "seed": 12346,
+        "vrm": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261221-000601-dfe8\\ex01\\avatar_seed12346.vrm",
+        "infoJson": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261221-000601-dfe8\\ex01\\vrm_seed12346\\vrm_info.json",
+        "checkJson": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261221-000601-dfe8\\ex01\\vrm_seed12346\\check.json",
+        "otherVrmFiles": [
+          "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261221-000601-dfe8\\ex01\\vrm_seed12346\\avatar_gen.vrm"
+        ]
+      }
+    ],
+    "seeds": [
+      12346
+    ],
+    "parentJobId": "hd-20261221-000601-dfe8"
+  },
+  "files": {
+    "glb": {
+      "path": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261221-000601-dfe8\\ex01\\hair_seed12346_nohead_chains.glb",
+      "bytes": 1044716,
+      "magic": "glTF",
+      "version": 2,
+      "declaredLength": 1044716,
+      "magicOk": true,
+      "lengthOk": true,
+      "jsonChunk": "JSON",
+      "asset": {
+        "version": "2.0",
+        "generator": "https://github.com/mikedh/trimesh"
+      },
+      "meshCount": 2,
+      "nodeCount": 2,
+      "skinCount": 0,
+      "materials": [
+        "hair",
+        "spring_chains"
+      ],
+      "extensionsUsed": [],
+      "vrmExt": false,
+      "mustVRM": false
+    },
+    "vrm": {
+      "path": "D:\\AI\\HairDeck\\plugin_data\\dsh\\jobs\\hd-20261221-000601-dfe8\\ex01\\avatar_seed12346.vrm",
+      "bytes": 13804616,
+      "magic": "glTF",
+      "version": 2,
+      "declaredLength": 13804616,
+      "magicOk": true,
+      "lengthOk": true,
+      "jsonChunk": "JSON",
+      "asset": {
+        "generator": "saturday06_blender_vrm_exporter_experimental_4.10.2",
+        "version": "2.0"
+      },
+      "meshCount": 3,
+      "nodeCount": 178,
+      "skinCount": 3,
+      "materials": [
+        "N00_000_00_FaceMouth_00_FACE",
+        "N00_000_00_EyeIris_00_EYE",
+        "N00_000_00_EyeHighlight_00_EYE",
+        "N00_000_00_Face_00_SKIN",
+        "N00_000_00_EyeWhite_00_EYE",
+        "N00_000_00_FaceBrow_00_FACE",
+        "N00_000_00_FaceEyeline_00_FACE",
+        "N00_000_00_Body_00_SKIN",
+        "N00_001_01_Bottoms_01_CLOTH",
+        "N00_004_01_Shoes_01_CLOTH",
+        "N00_004_01_Tops_01_CLOTH",
+        "N00_000_00_HairBack_00_HAIR",
+        "Hair_gen_MToon"
+      ],
+      "extensionsUsed": [
+        "KHR_materials_unlit",
+        "VRM"
+      ],
+      "vrmExt": true,
+      "vrmMeta": {
+        "title": "HairDeck avatar"
+      },
+      "mustVRM": true
+    }
+  }
+}
